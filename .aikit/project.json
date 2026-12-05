@@ -47,5 +47,11 @@
     "drm-free",
     "commercial-license"
   ],
-  "ui_required": true
+  "ui_required": true,
+  "archived": true,
+  "archived_at": "2026-11-05",
+  "archive_reason": "Retired experiment",
+  "archive_repo": "AegeanWorks/Aldervale",
+  "archive_description": "[ARCHIVED] ALDERVALE - a 2.5D medieval RPG with three renderers over one engine: a GPU WebGL2 build, a software pixel build and a dense ASCII terminal build.",
+  "archive_origin": "projects/Aldervale"
 }
